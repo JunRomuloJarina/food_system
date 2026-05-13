@@ -94,7 +94,7 @@ CREATE TABLE IF NOT EXISTS order_items (
 
 -- Default admin  (password: Admin@123) if the admin cant log in use this hash AdB05iV3P6yow
 INSERT INTO users (username, password, role) VALUES
-('admin', '$2y$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin');
+('admin', 'AdB05iV3P6yow', 'admin');
 
 -- Default student  (password: student123)
 INSERT INTO users (username, password, role) VALUES
