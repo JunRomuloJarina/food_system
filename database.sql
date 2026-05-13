@@ -92,7 +92,7 @@ CREATE TABLE IF NOT EXISTS order_items (
 --  Seed Data
 -- ============================================================
 
--- Default admin  (password: Admin@123) if the admin cant log in use this hash AdB05iV3P6yow
+-- Default admin  (password: Admin@123) 
 INSERT INTO users (username, password, role) VALUES
 ('admin', 'AdB05iV3P6yow', 'admin');
 
