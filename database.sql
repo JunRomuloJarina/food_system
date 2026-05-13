@@ -96,13 +96,6 @@ CREATE TABLE IF NOT EXISTS order_items (
 INSERT INTO users (username, password, role) VALUES
 ('admin', 'AdB05iV3P6yow', 'admin');
 
--- Default student  (password: student123)
-INSERT INTO users (username, password, role) VALUES
-('student1', '$2y$12$BJ9P.ESWH7XC5qJRdFDCVOV3T3tRMH.j5t2Y0GkMpAtmWpDc9y5O', 'student');
-
--- Categories
-INSERT INTO categories (name) VALUES
-('Main Course'), ('Snacks'), ('Beverages'), ('Desserts'), ('Breakfast');
 
 -- Food items
 INSERT INTO food_items (category_id, name, description, price, image_path, is_available) VALUES
